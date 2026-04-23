@@ -1,0 +1,21 @@
+{
+  "overview": "A speech-to-text converter that lets you record your voice and get a real-time live transcription. Supports multiple languages, copy to clipboard, and text file download.",
+  "features": [
+    "Live speech-to-text transcription using Web Speech API",
+    "Language selector with browser default detection",
+    "Copy transcript to clipboard with visual feedback",
+    "Download transcript as a .txt file",
+    "Clear button to reset transcriptions",
+    "Keyboard navigation and screen reader accessibility",
+    "Browser compatibility fallback messaging"
+  ],
+  "category": "tool",
+  "tags": [
+    "speech-to-text",
+    "transcription",
+    "voice",
+    "accessibility",
+    "productivity"
+  ],
+  "last_updated": "2026-04-23T07:53:28.251Z"
+}
